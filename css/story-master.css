@@ -276,15 +276,24 @@ p {
     margin-top: 10%;
 }
 
+/*@font-face {*/
+/*    font-family: hardCodedHarrington;*/
+/*    src: url(../Fonts/HARNGTON.TTF);*/
+/*}*/
 
-
-#candyManSong {
-    font-family: Harrington, sans-serif;
+.candyManSong {
+    /*font-family: Harrington, sans-serif;*/
+    font-family: hardCodedHarrington, sans-serif;
     margin: 5% 25% 5% 25%;
     text-align: center;
     /*margin-top: 10%;*/
     /*margin-bottom: 10%;*/
     /*line-height: max(2.5rem);*/
+}
+
+.goldenTicketFound {
+    /*margin: 5% 25% 5% 25%;*/
+    text-align: center;
 }
 
 /*#pBeforeWeasleyLetter {*/
@@ -306,8 +315,12 @@ p {
     font-family: "Berkshire Swash", sans-serif;
     /*margin-top: 10%;*/
     /*margin-bottom: 10%;*/
-    line-height: max(2.5rem);
+    /*line-height: max(2.5rem);*/
+    margin-right: 10%;
+    margin-left: 10%;
 }
+
+
 
 #paradiseSong {
     font-family: "Berkshire Swash", sans-serif;
@@ -348,6 +361,8 @@ p {
     text-shadow: 1px 1px black, 2px 2px 5px deepskyblue;
     transform: scale(1.1);
 }
+
+
 
 /*@media screen and (max-width: 420px) {*/
 /*    .container {*/
