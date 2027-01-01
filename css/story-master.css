@@ -313,6 +313,7 @@ p {
 
 .wonkaLetter {
     font-family: "Berkshire Swash", sans-serif;
+    font-size: 1.2rem;
     /*margin-top: 10%;*/
     /*margin-bottom: 10%;*/
     /*line-height: max(2.5rem);*/
@@ -324,6 +325,7 @@ p {
 
 #paradiseSong {
     font-family: "Berkshire Swash", sans-serif;
+    font-size: 1.2rem;
     margin: 5% 20% 5% 20%;
     text-align: center;
     /*margin-top: 10%;*/

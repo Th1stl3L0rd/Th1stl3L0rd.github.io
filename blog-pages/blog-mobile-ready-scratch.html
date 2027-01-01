@@ -1,0 +1,424 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- App title -->
+    <title>Responsive Pure CSS Menu</title>
+    <!-- Link CSS file -->
+<!--    <link rel="stylesheet" href="style.css">-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+    /* Theming */
+    @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"); /* import font */
+
+    :root{
+    --white: #f9f9f9;
+    --black: #36383F;
+    --gray: #85888C;
+        --menu-background-color: #333; /* Dark background color */
+        --menu-text-color: #fff; /* White text color */
+        --hover-color: #ff9900; /* Color on hover */
+    } /* variables*/
+
+    /*:root {*/
+    /*    --menu-background-color: #333; !* Dark background color *!*/
+    /*    --menu-text-color: #fff; !* White text color *!*/
+    /*    --hover-color: #ff9900; !* Color on hover *!*/
+    /*}*/
+
+    /* Reset */
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    body{
+    background-color: var(--black);
+    font-family: "Poppins", sans-serif;
+    }
+    a{
+    text-decoration: none;
+    }
+    ul{
+    list-style: none;
+    }
+    /* Header */
+    /*.header{*/
+    /*    background-color: var(--black);*/
+    /*    box-shadow: 1px 1px 5px 0px var(--gray);*/
+    /*    position: sticky;*/
+    /*    top: 0;*/
+    /*    width: 100%;*/
+    /*}*/
+    /* Logo */
+    .logo{
+        display: inline-block;
+        /*color: var(--white);*/
+        font-size: 50px;
+        margin-left: 10px;
+        background-image: linear-gradient(45deg, mediumvioletred, crimson, red, orangered, orange,
+        gold, yellow, lawngreen, green, deepskyblue, dodgerblue,
+        indigo, blueviolet, darkviolet, purple, darkmagenta, magenta);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        font-family: "Cabin Sketch", sans-serif;
+        /*font-size: 10.5rem;*/
+        font-weight: 700;
+        font-style: normal;
+        filter: drop-shadow(0px 0px 1px ghostwhite);
+        text-align: center;
+    }
+    /* Nav menu */
+    .nav{
+        width: 100%;
+        height: auto;
+        position: fixed;
+        background-color: var(--black);
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height .5s ease-out;
+
+    }
+    .menu a{
+        display: block;
+        padding: 30px;
+        color: var(--white);
+    }
+    /*.menu a:hover{*/
+    /*    background-color: var(--gray);*/
+    /*}*/
+    /*.nav{*/
+    /*    max-height: 0;*/
+    /*    transition: max-height .5s ease-out;*/
+    /*}*/
+    /* Menu Icon */
+    .hamb{
+        cursor: pointer;
+        float: right;
+        padding: 40px 20px;
+    }/* Style label tag */
+
+    .hamb-line {
+        background: var(--white);
+        display: block;
+        height: 2px;
+        position: relative;
+        width: 24px;
+
+    } /* Style span tag */
+
+    .hamb-line::before,
+    .hamb-line::after{
+        background: var(--white);
+        content: '';
+        display: block;
+        height: 100%;
+        position: absolute;
+        transition: all .2s ease-out;
+        width: 100%;
+    }
+    .hamb-line::before{
+        top: 5px;
+    }
+    .hamb-line::after{
+        top: -5px;
+    }
+
+    .side-menu {
+        display: none;
+    } /* Hide checkbox */
+    /* Toggle menu icon */
+    .side-menu:checked ~ nav{
+        max-height: 100%;
+    }
+    .side-menu:checked ~ .hamb .hamb-line {
+        background: transparent;
+    }
+    .side-menu:checked ~ .hamb .hamb-line::before {
+        transform: rotate(-45deg);
+        top:0;
+    }
+    .side-menu:checked ~ .hamb .hamb-line::after {
+        transform: rotate(45deg);
+        top:0;
+    }
+
+    body:has(.side-menu:checked) {
+        overflow: hidden;
+    }
+    /* Responsiveness */
+    @media (min-width: 768px) {
+        .nav{
+            max-height: none;
+            top: 0;
+            position: relative;
+            float: right;
+            width: 100vw;
+            background-color: var(--black);
+            box-shadow: 1px 1px 5px 0 var(--gray);
+            /*border-style: solid;*/
+            /*border-bottom-color: white;*/
+        }
+        .menu li{
+            float: left;
+        }
+        /*.menu a:hover{*/
+        /*    background-color: transparent;*/
+        /*    color: var(--gray);*/
+
+        /*}*/
+
+        .hamb{
+            display: none;
+        }
+    }
+    .header{
+        background-color: var(--black);
+        box-shadow: 1px 1px 5px 0 var(--gray);
+        position: sticky;
+        top: 0;
+        width: 100%;
+    }
+    /* Sub nav */
+    /*.subnav-content {*/
+    /*    background-color:  var(--white);*/
+    /*    width: 100%;*/
+    /*    z-index: 1;*/
+    /*    padding: 20px 0 ;*/
+    /*    display: none;*/
+    /*}*/
+    /*.subnav-content a {*/
+    /*    color: var(--black);*/
+    /*    text-decoration: none;*/
+    /*    padding: 0;*/
+    /*    margin: 10px 0;*/
+    /*    text-align: center;*/
+    /*}*/
+    /*.subnav:hover .subnav-content {*/
+    /*    display: block;*/
+    /*}*/
+    /*@media (min-width: 768px) {*/
+    /*        !* Sub nav *!*/
+    /*    .subnav-content {*/
+    /*        padding: 20px 0 ;*/
+    /*        display: none;*/
+    /*        background-color:  var(--black);*/
+    /*    }*/
+    /*    .subnav-content a {*/
+    /*        color: white;*/
+    /*    }*/
+    /*}*/
+    /* Define CSS variables for colors */
+    /*:root {*/
+    /*    --menu-background-color: #333; !* Dark background color *!*/
+    /*    --menu-text-color: #fff; !* White text color *!*/
+    /*    --hover-color: #ff9900; !* Color on hover *!*/
+    /*}*/
+
+    /* Use CSS variables in your menu styles */
+
+    /*.nav {*/
+    /*    width: 100%;*/
+    /*    height: auto;*/
+    /*    background-color: var(--black);*/
+    /*    overflow: hidden;*/
+    /*}*/
+    .menu a {
+        display: block;
+        font-size: 1.35rem;
+        padding: 20px;
+        color: var(--menu-text-color);
+    }
+    /* Add gradient background */
+    .menu {
+        background-image: linear-gradient(to bottom, #333, #666); /* Gradient from dark to light */
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Shadow with blur effect */
+    }
+
+    /* Add box shadow */
+    /*.menu {*/
+    /*    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); !* Shadow with blur effect *!*/
+    /*}*/
+    /* Change text color on hover */
+    .menu a:hover {
+        /*color: var(--hover-color); !* Change to your desired hover color *!*/
+        background-image: repeating-linear-gradient(45deg, mediumvioletred, crimson, red, orangered, orange,
+        gold, yellow, lawngreen, green, deepskyblue, dodgerblue,
+        indigo, blueviolet, darkviolet, purple, darkmagenta, magenta 50%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        filter: drop-shadow(0 -5px 15px black);
+        /*text-shadow: orchid 0 0 2px;*/
+        text-decoration:  orchid underline;
+        transform: scale(125%); /* Increase the size by 30% on hover */
+        /*font-size: 2rem;*/
+        opacity: 1; /* Change to full opacity on hover */
+        /*background-color: white;*/
+        /*color: var(--gray);*/
+        font-weight: 1000;
+    text-shadow: -1px -1px 0 rgba(255, 255, 255, 0.05), 1px -1px 0 rgba(255, 255, 255, 0.05),
+    -1px 1px 0 rgba(255, 255, 255, 0.05), 1px 1px 0 rgba(255, 255, 255, 0.05);
+        /*color: white;*/
+
+    }
+
+    /* Add underline on hover */
+    /*.menu a:hover {*/
+    /*    text-decoration: underline;*/
+    /*}*/
+
+    /* Scale effect on hover */
+    /*.menu a:hover {*/
+    /*    transform: scale(1.75); !* Increase the size by 30% on hover *!*/
+    /*}*/
+
+    /* Fade in/out effect on hover */
+    .menu a {
+        opacity: 0.7; /* Set initial opacity */
+        transition: opacity 0.3s ease; /* Add transition for smooth effect */
+    }
+    /*.menu a:hover {*/
+    /*    opacity: 1; !* Change to full opacity on hover *!*/
+    /*}*/
+    /* Define the slide animation */
+    @keyframes slideIn {
+        from {
+            transform: translateY(-100%);
+            opacity: 0;
+        }
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+    /* Apply the animation to the menu items */
+    .side-menu:checked~nav .menu a {
+        animation: slideIn 0.5s forwards;
+    }
+    /*@media (min-width: 768px) {*/
+
+        /*.subnav-content li {*/
+        /*    display: block;*/
+        /*    width: 100%;*/
+        /*    background-color: var(--black);*/
+        /*}*/
+        /*.subnavbtn:focus+.subnav-content {*/
+        /*    display: block;*/
+        /*}*/
+        /*.subnav:hover .subnav-content {*/
+        /*    display: block;*/
+        /*}*/
+        /*.subnav:focus-within .subnav-content {*/
+        /*    display: block;*/
+        /*}*/
+        /*.subnav-content a:focus {*/
+        /*    background-color: var(--white);*/
+        /*    color: var(--black);*/
+        /*}*/
+    /*}*/
+    h1 {
+        margin: 75px 0 0 25px;
+        font-size: 2.75rem;
+    }
+    h2 {
+        margin: 0 25px 0 25px;
+        /*font-size: 2rem;*/
+    }
+    p {
+        margin: 25px;
+        text-align: left;
+        font-size: 1.2rem;
+        /*font-weight: 600;*/
+    }
+
+    </style>
+
+</head>
+<body>
+<!-- Navigation bar -->
+<!-- Navigation bar -->
+<header class="header" role="banner">
+    <!-- Logo -->
+    <a href="#" class="logo" aria-label="Home">
+        The Queer Hermit
+    </a>
+    <!-- Hamburger icon -->
+    <input class="side-menu" type="checkbox" id="side-menu" />
+    <label class="hamb" for="side-menu" aria-label="Menu">
+        <span class="hamb-line"></span>
+    </label>
+    <!-- Menu -->
+    <nav class="nav" role="navigation" aria-label="Main">
+        <ul class="menu">
+            <li><a href="#" aria-current="page">Home</a></li>
+            <li><a href="#">Arts & Crafts</a></li>
+            <li><a href="#">Food</a></li>
+            <li><a href="#">Health & Wellness</a></li>
+            <li><a href="#">Humanities</a></li>
+            <li><a href="#">Science & Nature</a></li>
+            <li><a href="#">Social Justice</a></li>
+            <li><a href="#">Writing & Literature</a></li>
+            <li><a href="#">Misc.</a></li>
+            <!-- Contact submenu -->
+<!--            <li aria-haspopup="true">-->
+<!--                <div class="subnav">-->
+<!--                    <a href="#" class="subnavbtn" aria-label="Contact" aria-controls="contact-submenu"-->
+<!--                       tabindex="0">Contact <i class="fa fa-caret-down"></i></a>-->
+<!--                    <ul class="subnav-content" role="menu" id="contact-submenu">-->
+<!--                        <li><a href="#" role="menuitem">Email</a></li>-->
+<!--                        <li><a href="#" role="menuitem">Twitter</a></li>-->
+<!--                        <li><a href="#" role="menuitem">Phone</a></li>-->
+<!--                    </ul>-->
+<!--                </div>-->
+<!--            </li>-->
+        </ul>
+    </nav>
+</header>
+<!-- Main content -->
+<main>
+    <article>
+        <h1 style="color: #FF8080">
+            Lorem ipsum
+        </h1>
+        <h2 style="color: #FF8080">
+            Lorem ipsum
+        </h2>
+        <p style="color: #D1D5DB">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        </p>
+        <p style="color: #D1D5DB">Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        </p>
+        <p style="color: #D1D5DB">Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        </p>
+        <p style="color: #D1D5DB">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        </p>
+        <p style="color: #D1D5DB">Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        </p>
+        <p style="color: #D1D5DB">Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        </p>
+        <h1 style="color: lightskyblue">
+            Lorem ipsum
+        </h1>
+        <h2 style="color: lightskyblue">
+            Lorem ipsum
+        </h2>
+        <p style="color: #D1D5DB">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        </p>
+        <p style="color: #D1D5DB">Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        </p>
+        <p style="color: #D1D5DB">Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        </p>
+        <p style="color: #D1D5DB">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        </p>
+        <p style="color: #D1D5DB">Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        </p>
+        <p style="color: #D1D5DB">Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        </p>
+    </article>
+</main>
+</body>
+</html>
