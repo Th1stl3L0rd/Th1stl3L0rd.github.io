@@ -8,6 +8,8 @@
     <!-- Link CSS file -->
 <!--    <link rel="stylesheet" href="style.css">-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Rubik Dirt">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
 
     <style>
     /* Theming */
@@ -133,6 +135,7 @@
     /* Toggle menu icon */
     .side-menu:checked ~ nav{
         max-height: 100%;
+        top: 59px;
     }
     .side-menu:checked ~ .hamb .hamb-line {
         background: transparent;
@@ -229,7 +232,7 @@
     .menu a {
         display: block;
         font-size: 1.35rem;
-        padding: 20px;
+        padding: 3vw;
         color: var(--menu-text-color);
     }
     /* Add gradient background */
@@ -321,8 +324,31 @@
         /*    color: var(--black);*/
         /*}*/
     /*}*/
+    #latestNews {
+        color: aqua;
+        font-family: "Rubik Dirt", sans-serif;
+        font-size: 4rem;
+        width: 90vw;
+        margin-top: 10%;
+        margin-left: 5%;
+        /*margin-bottom: 10%;*/
+    }
+    img {
+        width: 90vw;
+        margin-top: 10%;
+        margin-left: 5%;
+        box-shadow: 0 0 5px 2px var(--gray);
+        border: grey solid 1px;
+    }
+    cite {
+        margin-top: 0;
+        margin-left: 50%;
+        font-family: Poppins, sans-serif;
+        font-size: .8rem;
+        color: #D1D5DB;
+    }
     h1 {
-        margin: 75px 0 0 25px;
+        margin: 5px 0 0 25px;
         font-size: 2.75rem;
     }
     h2 {
@@ -333,8 +359,32 @@
         margin: 25px;
         text-align: left;
         font-size: 1.2rem;
+        color: #D1D5DB
         /*font-weight: 600;*/
     }
+    .moreArticles {
+        display: flex;
+        grid-gap: 1rem;
+    }
+    /*.thumbnailPhoto {*/
+    /*    width: 30vw;*/
+    /*    margin-top: 10%;*/
+    /*    margin-left: 5%;*/
+    /*    box-shadow: 0 0 5px 2px var(--gray);*/
+    /*    border: grey solid 1px;*/
+    /*    !*display: flex;*!*/
+    /*    !*grid-gap: 1rem;*!*/
+    /*}*/
+    /*.thumbnailH1 {*/
+    /*    font-size: 1rem;*/
+    /*}*/
+    /*.thumbnailH2 {*/
+    /*    font-size: 1rem;*/
+    /*}*/
+    /*.thumbnailCite {*/
+    /*    display: flex;*/
+    /*    grid-gap: 1rem;*/
+    /*}*/
 
     </style>
 
@@ -364,6 +414,7 @@
             <li><a href="#">Social Justice</a></li>
             <li><a href="#">Writing & Literature</a></li>
             <li><a href="#">Misc.</a></li>
+            <li><a href="#">About</a></li>
             <!-- Contact submenu -->
 <!--            <li aria-haspopup="true">-->
 <!--                <div class="subnav">-->
@@ -382,43 +433,94 @@
 <!-- Main content -->
 <main>
     <article>
+        <div id="latestNews">What's New</div>
+        <img src="/images/pexels-marek-kupiec-1696944-10132976.jpg">
+        <cite>Image by Marek Kupiec, pexels.com</cite>
         <h1 style="color: #FF8080">
             Lorem ipsum
         </h1>
         <h2 style="color: #FF8080">
             Lorem ipsum
         </h2>
-        <p style="color: #D1D5DB">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
         </p>
-        <p style="color: #D1D5DB">Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        <p>Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
         </p>
-        <p style="color: #D1D5DB">Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        <p>Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
         </p>
-        <p style="color: #D1D5DB">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
         </p>
-        <p style="color: #D1D5DB">Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        <p>Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
         </p>
-        <p style="color: #D1D5DB">Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        <p>Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
         </p>
+        <img src="/images/pexels-marek-kupiec-1696944-10132976.jpg">
+        <cite>Image by Marek Kupiec, pexels.com</cite>
         <h1 style="color: lightskyblue">
             Lorem ipsum
         </h1>
         <h2 style="color: lightskyblue">
             Lorem ipsum
         </h2>
-        <p style="color: #D1D5DB">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
         </p>
-        <p style="color: #D1D5DB">Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        <p>Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
         </p>
-        <p style="color: #D1D5DB">Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        <p>Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
         </p>
-        <p style="color: #D1D5DB">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
         </p>
-        <p style="color: #D1D5DB">Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        <p>Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
         </p>
-        <p style="color: #D1D5DB">Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        <p>Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        </p>
+        <img src="/images/pexels-marek-kupiec-1696944-10132976.jpg">
+        <cite>Image by Marek Kupiec, pexels.com</cite>
+        <h1 style="color: mediumpurple">
+            Lorem ipsum
+        </h1>
+        <h2 style="color: mediumpurple">
+            Lorem ipsum
+        </h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        </p>
+        <p>Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        </p>
+        <p>Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
+        </p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sequi culpa tempor voluptate qui aliquip qui dignissimos explicabo voluptas numquam. Nesciunt enim accusamus proident fugiat iusto nisi sequi id irure excepteur. Labore esse nulla aut sint. Sed ducimus irure odit non inventore. Atque enim sint excepteur nemo voluptate velit labore. Aute numquam velit quae ratione ut do anim qui obcaecati ratione voluptate deleniti ab.
+        </p>
+        <p>Non quia aute nostrud pariatur ea ab quos explicabo at quis beatae. Labore proident aspernatur nostrud dolor occaecat ullamco tempor atque. Exercitation non at dolore quia ipsam. Molestias quisquam molestias laboris odio. Sint elit aliquip vitae duis veniam quasi beatae architecto officia magna voluptate quia similique.
+        </p>
+        <p>Ex magnam consequuntur ullamco est id commodo fugiat proident. Ratione labore provident nemo quia dignissimos elit veritatis excepteur ipsum. Dolores quae aute adipiscing cillum inventore dolor mollit neque ex veniam do. Consequat explicabo fugiat sed cillum sed commodo obcaecati culpa voluptate fugiat aute. Laboris ex deserunt adipiscing ducimus ipsam in ad ab reprehenderit aute quaerat. Deleniti aut voluptate excepturi provident. Labore nulla similique magni minim.
         </p>
     </article>
+<!--    <article class="moreArticles">-->
+<!--        <img class="thumbnailPhoto" src="/images/pexels-marek-kupiec-1696944-10132976.jpg">-->
+<!--&lt;!&ndash;        <cite class="thumbnailCite">Image by Marek Kupiec, pexels.com</cite>&ndash;&gt;-->
+<!--        <h1 class="thumbnailH1" style="color: mediumpurple">-->
+<!--            Lorem ipsum-->
+<!--        </h1>-->
+<!--        <h2 class="thumbnailH2" style="color: mediumpurple">-->
+<!--            Lorem ipsum-->
+<!--        </h2>-->
+<!--        <img class="thumbnailPhoto" src="/images/pexels-marek-kupiec-1696944-10132976.jpg">-->
+<!--&lt;!&ndash;        <cite class="thumbnailCite">Image by Marek Kupiec, pexels.com</cite>&ndash;&gt;-->
+<!--        <h1 class="thumbnailH1" style="color: mediumpurple">-->
+<!--            Lorem ipsum-->
+<!--        </h1>-->
+<!--        <h2 class="thumbnailH2" style="color: mediumpurple">-->
+<!--            Lorem ipsum-->
+<!--        </h2>-->
+<!--        <img class="thumbnailPhoto" src="/images/pexels-marek-kupiec-1696944-10132976.jpg">-->
+<!--&lt;!&ndash;        <cite class="thumbnailCite">Image by Marek Kupiec, pexels.com</cite>&ndash;&gt;-->
+<!--        <h1 class="thumbnailH1" style="color: mediumpurple">-->
+<!--            Lorem ipsum-->
+<!--        </h1>-->
+<!--        <h2 class="thumbnailH2" style="color: mediumpurple">-->
+<!--            Lorem ipsum-->
+<!--        </h2>-->
+<!--    </article>-->
 </main>
 </body>
 </html>
